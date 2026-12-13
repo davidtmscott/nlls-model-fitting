@@ -57,7 +57,7 @@ __Approximate Total Run Time:__
 
 #### Example Output:
 
-![Example Model Plot](output/Model_Plots/MTD2293.pdf)
+![Example Model Plot](output/Model_Plots/MTD2293.png)
 
 
 #### Workflow Overview:
